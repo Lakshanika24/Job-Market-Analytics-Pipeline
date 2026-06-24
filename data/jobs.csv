@@ -1,0 +1,11 @@
+JobID,Role,Company,Location,Salary,Skill
+1,Data Engineer,TCS,Bangalore,700000,Python
+2,Data Analyst,Infosys,Bangalore,600000,SQL
+3,Data Engineer,Wipro,Hyderabad,800000,Airflow
+4,Data Scientist,Accenture,Pune,900000,Python
+5,Data Engineer,Cognizant,Chennai,750000,SQL
+6,Data Analyst,Capgemini,Bangalore,650000,Power BI
+7,Data Engineer,IBM,Bangalore,950000,Python
+8,Data Scientist,Deloitte,Hyderabad,1000000,Machine Learning
+9,Data Engineer,HCL,Chennai,850000,Spark
+10,Data Analyst,TCS,Hyderabad,700000,Excel
